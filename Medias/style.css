@@ -1,0 +1,13 @@
+.raro {
+  background-color: brown;
+}
+
+.border {
+  border: 1px solid black;
+}
+
+#evento {
+  width: 100px;
+  height: 100px;
+  background-color: lightgreen;
+}
